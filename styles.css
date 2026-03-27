@@ -1,0 +1,47 @@
+
+body{
+    background-color: beige;
+    padding: 40px 20px;
+}
+.quote-container{
+    background-color: cornsilk;
+    margin: 0 auto;
+    max-width: 600px;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.07);
+}
+h1{
+    color: darkslategray;
+    font-weight: bolder;
+    margin-bottom: 0;
+}
+.quotes{
+    background-color: burlywood;
+    padding: 20px;
+    border-radius: 16px;
+    border-left: 4px solid orange;
+}
+button{
+    background-color: chocolate;
+    color: white;
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 16px;
+}
+.quotes p{
+    font-style: italic;
+    font-size: 30px;
+    color:gray
+}
+.quotes span{
+    font-size: 15px;
+    font-weight: bold;
+    color: darkslategray;
+}
+
